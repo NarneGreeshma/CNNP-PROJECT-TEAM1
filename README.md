@@ -211,14 +211,3 @@ python app.py
 
 **Project Domain:** Computer Networks / Network Diagnostics
 
-## 👥 Contributors
-
-Add your project team members here.
-
-## 📜 License
-
-This project is developed for academic and educational purposes.
-
----
-
-⭐ If you find this project interesting, consider giving this repository a star!
